@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Fashion & Editorial Photography</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-zoom-in" data-aos-duration="2000">
+            <h1>SHADOW & LIGHT</h1>
+            <p>Editorial Fashion Photography</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="grid">
+            <div class="photo-card" data-aos="fade-up">
+                <img src="images/fashion1.jpg" alt="Editorial Portrait 1">
+                <div class="overlay"><span>View Project</span></div>
+            </div>
+            
+            <div class="photo-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="images/fashion2.jpg" alt="Editorial Portrait 2">
+                <div class="overlay"><span>View Project</span></div>
+            </div>
+
+            <div class="photo-card tall" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/fashion3.jpg" alt="Editorial Portrait 3">
+                <div class="overlay"><span>View Project</span></div>
+            </div>
+            
+            </div>
+    </main>
+
+    <section id="about" class="container" data-aos="fade-in">
+        <div class="about-grid">
+            <h2>The Vision</h2>
+            <p>Specializing in dramatic lighting and cinematic fashion portraits. Capturing the intersection of fabric, form, and shadow.</p>
+            <a href="mailto:hello@yourname.com" class="contact-btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 120,
+            delay: 0,
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: false,
+        });
+    </script>
+</body>
+</html>
